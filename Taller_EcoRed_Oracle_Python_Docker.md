@@ -208,10 +208,17 @@ DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
+<img width="1366" height="768" alt="imagen" src="https://github.com/user-attachments/assets/eee03ef5-16cb-43a1-9f8b-73069e3b6e24" />
+Aqui comprobamos que los archivos esten completos
 
+<img width="1366" height="768" alt="imagen" src="https://github.com/user-attachments/assets/699700d6-af98-464f-8b83-744a039e45ac" />
+Cambiamos el nombre del archivo a .env y ponemos lo datos del OCI
 ## Fase 4. Ejecutar y probar desde VS Code
 
 ### Paso 4.1. Instalar las dependencias
+
+<img width="875" height="609" alt="imagen" src="https://github.com/user-attachments/assets/420e958c-ac25-4957-a087-9639282b3437" />
+Instalar las dependencias
 
 ```powershell
 py -3.12 -m venv .venv
@@ -232,6 +239,10 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
+<img width="338" height="90" alt="imagen" src="https://github.com/user-attachments/assets/00017d28-236c-41a5-bc9e-33622a2e13c2" />
+Y comprobamos que la pagina ejecuto correctamente
+<img width="744" height="186" alt="imagen" src="https://github.com/user-attachments/assets/2cedc2e9-f996-4555-81a7-92c49cfd0616" />
+
 ### Paso 4.3. Registrar una empresa
 
 Abre http://localhost:5000, utiliza el acceso simulado y registra:
@@ -245,6 +256,11 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 
 Pulsa **Guardar empresa**.
 
+<img width="588" height="455" alt="imagen" src="https://github.com/user-attachments/assets/a2aa8c7b-71d7-4614-8ecf-80eb8749ed32" />
+Creamos la empresa con la informacion proporcionada
+
+<img width="311" height="291" alt="imagen" src="https://github.com/user-attachments/assets/6a7dd92d-0c7b-4514-b52c-492ed5ec7a5c" />
+Vemos que se haya guardado
 ### Paso 4.4. Registrar un material
 
 En Materiales registra:
@@ -258,6 +274,8 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+
+<img width="582" height="132" alt="imagen" src="https://github.com/user-attachments/assets/507054eb-88f9-4ee4-9021-8f6309e4b5cf" />
 
 ### Paso 4.5. Verificar la información en Oracle
 
@@ -296,6 +314,9 @@ CMD ["python", "app.py"]
 ```
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
+
+<img width="446" height="167" alt="imagen" src="https://github.com/user-attachments/assets/d38a5867-6284-412d-a226-4508f94a7b26" />
+
 
 ### Paso 5.2. Construir la imagen
 
